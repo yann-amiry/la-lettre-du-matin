@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "date": "2026-12-21",
+    "date_label": "Lundi 21 décembre 2026",
+    "mention": "À la une",
+    "phrase_du_jour": "Ce lundi : un budget adopté sans un seul vote, parce que le RN a refusé de censurer ; Vinci, taxé, réclame des péages en hausse jusqu’à 60 % ; des parents font plier Valérie Pécresse devant le juge ; neuf villes ferment la porte aux data centers ; à Tours, les caméras des policiers racontent, minute par minute, le tir qui a éborgné Maël, 16 ans.",
+    "titre": "Un budget sans un seul vote",
+    "titres": [
+      "Le budget passe sans un vote : le RN a regardé ailleurs",
+      "Péages : taxé par l’État, Vinci voulait faire payer l’automobiliste",
+      "Lycées : des parents font plier Valérie Pécresse devant le juge",
+      "Neuf villes ferment la porte aux data centers",
+      "À Tours, les caméras racontent le tir qui a éborgné Maël, 16 ans"
+    ],
+    "vignette": {
+      "alt": "L'hémicycle de l'Assemblée nationale pendant les débats budgétaires",
+      "credit": "Photo : Bastien Ohier / Hans Lucas, via AFP.",
+      "url": "https://img.20mn.fr/9JqD5TuJQm-BjLNNXeR4vik/1200x768_illustration-showing-a-wide-angle-view-of-the-hemicycle-during-the-continued-discussion-of-the-plfss-2026-draft-social-security-financing-bill-for-2026-at-the-palais-bourbon-in-the-hemicycle-of-the-national-assembly-in-paris-france-on-november-5-2025-photo-by-bastien-ohier-hans-lucas-via-afp"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "date_label": "Dimanche 20 décembre 2026",
+    "mention": "Archives",
+    "phrase_du_jour": "Quatre histoires, cinq minutes : une pancarte qui résume un samedi, des salaires qui montent chez un géant du pétrole, un milliardaire remboursé par le fisc, et une image qui se fissure.",
+    "titre": "Quatre histoires, cinq minutes",
+    "titres": [
+      "« Cher Père Noël, je voudrais pouvoir manifester »",
+      "Chez TotalEnergies, 200 euros de plus par mois",
+      "Plus de 5 milliards de patrimoine, et le fisc lui a rendu 35 821 euros",
+      "« Jordan Bardella n’est plus un atout »"
+    ],
+    "vignette": {
+      "alt": "L'économiste Gabriel Zucman",
+      "credit": "Gabriel Zucman. Photo : Christian Buffa / picture alliance / MAXPPP.",
+      "url": "https://www.fes.de/public/_processed_/8/c/csm_picture_alliance__MAXPPP__CHRISTIAN_BUFFA_fe0c27ee41.webp"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "date_label": "Samedi 19 décembre 2026",
+    "mention": "Premier numéro",
+    "phrase_du_jour": "Quatre histoires, cinq minutes : un budget laissé passer, des ouvriers qui font plier leur direction, des toits qui baissent les factures, et une chaîne qui paie ses dérapages.",
+    "titre": "Le premier numéro",
+    "titres": [
+      "Budget 2027 : la gauche a dit non, le RN a laissé passer",
+      "Chez Naval Group, le débrayage a payé",
+      "500 euros pour chauffer une passoire, ou un toit qui rapporte",
+      "CNews : 17 rappels à l’ordre en un an"
+    ],
+    "vignette": {
+      "alt": "Salariés de Naval Group rassemblés à Lorient",
+      "credit": "Salariés de Naval Group à Lorient. Photo : Le Télégramme.",
+      "url": "https://lherminerouge.fr/wp-content/uploads/2026/12/image-49.png"
+    }
+  }
+]
