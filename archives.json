@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-22",
+    "date_label": "Mardi 22 décembre 2026",
+    "mention": "À la une",
+    "phrase_du_jour": "Ce mardi : à France Travail, 900 postes en moins quand le chômage remonte ; Canal+, taxé comme Netflix, menace de couper le robinet du cinéma ; à l’Opéra de Paris, Turandot sans décor, les techniciens réclamant leurs salaires ; à Katowice, les Bleues du handball ont éteint l’Allemagne, 28 à 18 ; à Kerem Shalom, Jean-Noël Barrot a franchi de quelques pas la porte de Gaza, sept camions d’aide derrière lui.",
+    "titre": "900 postes en moins à France Travail",
+    "titres": [
+      "France Travail perd 900 postes : « un coup de massue »",
+      "Taxé comme Netflix, Canal+ menace de fermer le robinet du cinéma français",
+      "À l’Opéra de Paris, Turandot en concert, Pulsations sans lumières",
+      "Les « Étouffeuses » : les Bleues règnent de nouveau sur l’Europe du handball",
+      "Quelques pas dans Gaza, sept camions d’aide : le geste de Jean-Noël Barrot"
+    ],
+    "vignette": {
+      "alt": "Un conseiller reçoit une demandeuse d’emploi dans une agence France Travail",
+      "credit": "Photo : département de la Seine-Saint-Denis.",
+      "url": "https://seinesaintdenis.fr/actualite/wp-content/uploads/2024/10/dossier-rsa-retour-a-lemploi.jpg"
+    }
+  },
+  {
     "date": "2026-12-21",
     "date_label": "Lundi 21 décembre 2026",
     "mention": "À la une",
