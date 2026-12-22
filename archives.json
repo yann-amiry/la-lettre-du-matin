@@ -16,7 +16,8 @@
       "alt": "Un conseiller reçoit une demandeuse d’emploi dans une agence France Travail",
       "credit": "Photo : département de la Seine-Saint-Denis.",
       "url": "https://seinesaintdenis.fr/actualite/wp-content/uploads/2024/10/dossier-rsa-retour-a-lemploi.jpg"
-    }
+    },
+    "url_edition": "https://raw.githubusercontent.com/yann-amiry/la-lettre-du-matin/main/editions/2026-12-22.html"
   },
   {
     "date": "2026-12-21",
@@ -35,7 +36,8 @@
       "alt": "L'hémicycle de l'Assemblée nationale pendant les débats budgétaires",
       "credit": "Photo : Bastien Ohier / Hans Lucas, via AFP.",
       "url": "https://img.20mn.fr/9JqD5TuJQm-BjLNNXeR4vik/1200x768_illustration-showing-a-wide-angle-view-of-the-hemicycle-during-the-continued-discussion-of-the-plfss-2026-draft-social-security-financing-bill-for-2026-at-the-palais-bourbon-in-the-hemicycle-of-the-national-assembly-in-paris-france-on-november-5-2025-photo-by-bastien-ohier-hans-lucas-via-afp"
-    }
+    },
+    "url_edition": "https://raw.githubusercontent.com/yann-amiry/la-lettre-du-matin/main/editions/2026-12-21.html"
   },
   {
     "date": "2026-12-20",
@@ -53,7 +55,8 @@
       "alt": "L'économiste Gabriel Zucman",
       "credit": "Gabriel Zucman. Photo : Christian Buffa / picture alliance / MAXPPP.",
       "url": "https://www.fes.de/public/_processed_/8/c/csm_picture_alliance__MAXPPP__CHRISTIAN_BUFFA_fe0c27ee41.webp"
-    }
+    },
+    "url_edition": "https://raw.githubusercontent.com/yann-amiry/la-lettre-du-matin/main/editions/2026-12-20.html"
   },
   {
     "date": "2026-12-19",
@@ -71,6 +74,7 @@
       "alt": "Salariés de Naval Group rassemblés à Lorient",
       "credit": "Salariés de Naval Group à Lorient. Photo : Le Télégramme.",
       "url": "https://lherminerouge.fr/wp-content/uploads/2026/12/image-49.png"
-    }
+    },
+    "url_edition": "https://raw.githubusercontent.com/yann-amiry/la-lettre-du-matin/main/editions/2026-12-19.html"
   }
 ]
