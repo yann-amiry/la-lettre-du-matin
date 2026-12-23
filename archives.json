@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-23",
+    "date_label": "Mercredi 23 décembre 2026",
+    "mention": "À la une",
+    "phrase_du_jour": "Ce mercredi : à Bercy, 10,9 milliards d’euros du budget 2027 mis sous clé jusqu’à la présidentielle ; à Rome, la gauche se rassemble et passe devant Giorgia Meloni dans les sondages ; en Gironde, les pins calcinés se vendent moitié prix, quand ils se vendent ; chez SFR, Patrick Drahi signe la vente pour plus de 20 milliards ; à Paris, Adam, Sam et Emma, un mois de prison après le 17 octobre, sortent relaxés du tribunal.",
+    "titre": "Budget 2027 : 10,9 milliards d’euros gelés",
+    "titres": [
+      "Budget 2027 : 10,9 milliards d’euros gelés, les ministres priés d’attendre la présidentielle",
+      "À Rome, l’opposition à Giorgia Meloni se rassemble — et passe devant dans les sondages",
+      "En Gironde et dans les Landes, la forêt calcinée se vend à moitié prix — quand elle se vend",
+      "SFR vendu plus de 20 milliards : Patrick Drahi signe, ses rivaux se partagent la maison",
+      "Un mois de prison après le 17 octobre, puis la relaxe : Adam, Sam et Emma libres"
+    ],
+    "url_edition": "https://raw.githubusercontent.com/yann-amiry/la-lettre-du-matin/main/editions/2026-12-23.html",
+    "vignette": {
+      "alt": "L’hémicycle de l’Assemblée nationale pendant la discussion d’un projet de loi de finances",
+      "credit": "Photo : Nicolas Messyasz / SIPA.",
+      "url": "https://img.20mn.fr/M6NSPwmYR8eC71vgZjiWpyk/1200x768_vue-generale-seance-publique-dans-l-hemicycle-discussion-du-projet-de-loi-de-finances-plf-2026-assemblee-national-paris-france-le-3-novembre-2025-public-session-in-the-chamber-debate-on-the-2026-finance-bill-national-assembly-paris-france-november-3-2025-04nicolasmessyasz-2025-11-03a-214a-credit-nicolas-messyasz-sipa-2511031525"
+    }
+  },
+  {
     "date": "2026-12-22",
     "date_label": "Mardi 22 décembre 2026",
     "mention": "À la une",
