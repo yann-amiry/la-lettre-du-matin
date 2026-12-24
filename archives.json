@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-24",
+    "date_label": "Jeudi 24 décembre 2026",
+    "mention": "À la une",
+    "phrase_du_jour": "Ce jeudi : chez le dentiste, la Sécurité sociale ne paiera plus que la moitié de la note ; à l’Élysée, la présidentielle avance aux 11 et 25 avril, au grand dam de Jean-Luc Mélenchon ; chez Canal+, un abonnement passe de 27,99 à 32,30 euros par mois ; aux urgences franciliennes, quelque 200 patients attendent chaque matin sur un brancard ; à Belgrade, les étudiants victorieux se choisissent un premier ministre pro-européen.",
+    "titre": "Santé : la Sécu paiera moins chez le dentiste",
+    "titres": [
+      "Chez le dentiste, la Sécu ne paiera plus que la moitié : 1,5 milliard transféré aux mutuelles et aux patients",
+      "Présidentielle avancée aux 11 et 25 avril : la droite et le RN applaudissent, la gauche dénonce un bricolage",
+      "Canal+ : la TVA double, l’abonné paie — et le cinéma français tremble pour ses 170 millions",
+      "Grippe, Covid, bronchiolite : les hôpitaux abordent Noël avec des records d’appels au 15",
+      "À Belgrade, les étudiants qui ont renversé le pouvoir se choisissent un premier ministre pro-européen"
+    ],
+    "url_edition": "https://raw.githubusercontent.com/yann-amiry/la-lettre-du-matin/main/editions/2026-12-24.html",
+    "vignette": {
+      "alt": "Un dentiste en blouse bleue examine une patiente installée au fauteuil",
+      "credit": "Photo : Cabinet SORE.",
+      "url": "https://www.cabinet-sore.fr/wp-content/uploads/2024/12/SORE-Dentistes-12.jpg"
+    }
+  },
+  {
     "date": "2026-12-23",
     "date_label": "Mercredi 23 décembre 2026",
     "mention": "À la une",
