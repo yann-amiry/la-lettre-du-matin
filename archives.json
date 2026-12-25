@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-25",
+    "date_label": "Vendredi 25 décembre 2026",
+    "mention": "À la une",
+    "phrase_du_jour": "Ce vendredi de Noël : à Lisieux, Massamba, 5 ans, demande pourquoi un monsieur a voulu les écraser ; au supermarché, les pâtes et le riz resteront payables en titres-restaurant ; dans le Beaujolais, un dîner à plus de 1 000 euros par convive attend toujours ses factures ; à la Ligue des droits de l’homme, 756 adhésions sont arrivées en quatre jours ; à La Hague, plus de 10 milliards d’euros de contrats engagent le nucléaire au-delà de 2040.",
+    "titre": "Lisieux : trois enfants pris pour cible",
+    "titres": [
+      "À Lisieux, trois enfants noirs pris pour cible : ce que la ville a mis neuf jours à regarder en face",
+      "Pâtes, riz, œufs : les titres-restaurant resteront acceptés au supermarché, et ce n’est plus une dérogation",
+      "Dîners à 1 000 euros le couvert, sondages, 27 kilos de feuilles : la Région Wauquiez sommée d’ouvrir ses comptes",
+      "« Ramassis de gauchistes » : depuis que Marine Le Pen attaque la Ligue des droits de l’homme, les adhésions affluent",
+      "Nucléaire : plus de 10 milliards de contrats EDF-Orano, et des usines à reconstruire dont le financement reste à écrire"
+    ],
+    "url_edition": "https://raw.githubusercontent.com/yann-amiry/la-lettre-du-matin/main/editions/2026-12-25.html",
+    "vignette": {
+      "alt": "Vue aérienne de la basilique Sainte-Thérèse, qui domine Lisieux",
+      "credit": "Photo : Franck Godard / CRT Normandie.",
+      "url": "https://www.normandie-tourisme.fr/app/uploads/2020/04/lisieux-franck-godard-crt-normandie.jpg"
+    }
+  },
+  {
     "date": "2026-12-24",
     "date_label": "Jeudi 24 décembre 2026",
     "mention": "À la une",
