@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-26",
+    "date_label": "Samedi 26 décembre 2026",
+    "mention": "À la une",
+    "titre": "Santé : le combat de Valérie Paecht",
+    "phrase_du_jour": "Ce samedi, au lendemain de Noël : à Toulon, Valérie Paecht, 65 ans, a fait plier un laboratoire américain ; dans les cabinets des généralistes, près de 2 000 infirmières attendent de savoir si le suivi des malades chroniques survivra au 30 décembre ; une semaine gagnée sur le calendrier de la présidentielle prive près de 16 000 jeunes de leur premier vote ; dans les élevages, des dizaines de millions d’animaux vivent encore en cage ; et au Journal officiel, le mariage ne vaut plus consentement.",
+    "titres": [
+      "« Le plus beau cadeau de Noël » : Valérie Paecht a fait plier le laboratoire, le traitement du cancer du pancréas arrive en janvier",
+      "Diabète, cœur, mémoire : les 2 000 infirmières Asalée jouent leur avenir le 30 décembre",
+      "Présidentielle avancée d’une semaine : près de 16 000 jeunes perdront leur premier vote",
+      "Des dizaines de millions d’animaux en cage, et douze ans d’attente pour les poules",
+      "420 voix contre zéro : le mariage ne crée plus aucune obligation sexuelle"
+    ],
+    "vignette": {
+      "url": "https://smartliving.ro/wp-content/uploads/2026/05/medicament-nou-cancer-pancreas.jpg",
+      "alt": "Des comprimés d’un nouveau traitement contre le cancer du pancréas",
+      "credit": "Photo : SmartLiving.ro."
+    },
+    "url_edition": "https://raw.githubusercontent.com/yann-amiry/la-lettre-du-matin/main/editions/2026-12-26.html"
+  },
+  {
     "date": "2026-12-25",
     "date_label": "Vendredi 25 décembre 2026",
     "mention": "À la une",
