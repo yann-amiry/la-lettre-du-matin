@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-27",
+    "date_label": "Dimanche 27 décembre 2026",
+    "mention": "À la une",
+    "phrase_du_jour": "Ce dimanche : rue de Rivoli, le BHV baisse le rideau à 19 heures après cent soixante-dix ans, et 650 salariés attendent le jugement du 11 janvier ; à Glomel, Cédric Gouagout est mort à 44 ans avant l’audience qui devait dire la « faute inexcusable » d’Imerys ; à Lisieux, trois enfants de 5, 11 et 16 ans attendent un rassemblement de soutien le 7 janvier ; à Belgrade, les étudiants serbes envoient un professeur de chimie à la présidence ; et dans le budget 2027, l’abattement des pensions tombe de 4 439 à 1 000 euros, en attendant les Sages.",
+    "titre": "BHV : le rideau tombe ce soir",
+    "titres": [
+      "Ce soir à 19 heures, le BHV ferme pour toujours : les murs resteront, les 650 salariés attendent",
+      "« J’ai reniflé toute cette poussière » : Cédric Gouagout est mort à 44 ans, un mois avant son audience",
+      "À Lisieux, un automobiliste aurait voulu renverser trois enfants noirs : la ville se rassemblera le 7 janvier",
+      "En Serbie, les étudiants ont renversé quatorze ans de pouvoir : ce dimanche, ils élisent un professeur de chimie",
+      "Pensions : l’abattement de 10 % tombe de 4 439 à 1 000 euros, et tout dépend désormais des Sages"
+    ],
+    "url_edition": "https://raw.githubusercontent.com/yann-amiry/la-lettre-du-matin/main/editions/2026-12-27.html",
+    "vignette": {
+      "alt": "La façade du BHV Marais, rue de Rivoli à Paris",
+      "credit": "Photo : O’bon Paris.",
+      "url": "https://www.obonparis.com/uploads/SHOPPING%20BHV%202019/BHV-2.jpg"
+    }
+  },
+  {
     "date": "2026-12-26",
     "date_label": "Samedi 26 décembre 2026",
     "mention": "À la une",
