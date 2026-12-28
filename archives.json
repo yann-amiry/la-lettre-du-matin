@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-28",
+    "date_label": "Lundi 28 décembre 2026",
+    "mention": "À la une",
+    "phrase_du_jour": "Ce lundi : après 800 kilomètres à pied depuis Marseille, Abdou, 75 ans, et les marcheurs du vivre-ensemble sont arrivés hier à Trappes ; dans le Lot-et-Garonne, il faudra dès aujourd’hui appeler le 15 avant toute urgence, une première en France ; 2 141 communes de plus sont reconnues en catastrophe naturelle pour la sécheresse, avec un délai qui court jusqu’au 23 janvier ; aux Abymes, Teddy Riner a tenu son premier meeting devant 400 personnes, en quête de parrainages ; et à Belgrade, le professeur de chimie des étudiants est élu président avec plus de 83 % des voix.",
+    "titre": "Trappes : 800 km à pied pour la fraternité",
+    "titres": [
+      "« Je marche, sans baisser la tête » : partis de Marseille, ils sont arrivés hier à Trappes",
+      "Dans le Lot-et-Garonne, on n’ira plus aux urgences sans appeler le 15 : une première en France",
+      "Sécheresse : 2 141 communes de plus reconnues en catastrophe naturelle, trente jours pour déclarer",
+      "« Une France qui n’oublie aucun de ses territoires » : Teddy Riner tient son premier meeting en Guadeloupe",
+      "En Serbie, le professeur de chimie des étudiants est élu président avec plus de 83 % des voix"
+    ],
+    "url_edition": "https://raw.githubusercontent.com/yann-amiry/la-lettre-du-matin/main/editions/2026-12-28.html",
+    "vignette": {
+      "alt": "Les marcheurs pour le vivre-ensemble en route vers Trappes",
+      "credit": "Photo : Postwire.",
+      "url": "https://postwire.fr/wp-content/uploads/postwire/2026-12-27/marche-768x576.jpg"
+    }
+  },
+  {
     "date": "2026-12-27",
     "date_label": "Dimanche 27 décembre 2026",
     "mention": "À la une",
