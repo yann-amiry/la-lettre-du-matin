@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-29",
+    "date_label": "Mardi 29 décembre 2026",
+    "mention": "À la une",
+    "phrase_du_jour": "Ce mardi : une fumée noire sur le port de La Havane après 32 bombes américaines, et des centaines de personnes place de la République pour dire non ; les pensions de base augmentent de 1,8 % vendredi, pendant que le gaz et le timbre montent aussi ; Mediapart démonte les marges réalisées sur les affiches du Rassemblement national, remboursées par l’État ; David Lisnard veut un septennat, des ordonnances et l’interdiction d’un syndicat de magistrats ; six centimes de plus par boîte pour un paracétamol enfin fabriqué en France ; et sous la glace de l’Antarctique, une forêt d’animaux vient d’être reconnue et protégée.",
+    "titre": "Cuba : 32 bombes sur La Havane, Paris répond",
+    "titres": [
+      "« Pourquoi laisse-t-on faire Trump ? » : après les bombes sur La Havane, Paris répond place de la République",
+      "Pensions en hausse de 1,8 %, gaz et timbre aussi : le 1er janvier, des deux côtés du porte-monnaie",
+      "Affiches et professions de foi : les marges que l’État rembourse sans jamais les négocier",
+      "Septennat, ordonnances, syndicat interdit : David Lisnard dessine un président aux mains libres",
+      "Six centimes par boîte : le paracétamol reviendra de Roussillon, en Isère, dès juillet",
+      "Sous la glace de l’Antarctique, une forêt sans arbres vient d’être reconnue et protégée"
+    ],
+    "url_edition": "https://raw.githubusercontent.com/yann-amiry/la-lettre-du-matin/main/editions/2026-12-29.html",
+    "vignette": {
+      "alt": "Une fumée noire monte du port de La Havane après la frappe américaine",
+      "credit": "Photo : Stéphane Larue.",
+      "url": "https://stephanelarue.com/wp-content/uploads/2026/12/cuba-une-fumee-noire-monte-du-port-de-la-havane-apres-la-frappe-americaine-768x432.jpg"
+    }
+  },
+  {
     "date": "2026-12-28",
     "date_label": "Lundi 28 décembre 2026",
     "mention": "À la une",
