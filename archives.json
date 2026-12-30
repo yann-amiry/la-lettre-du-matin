@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-30",
+    "date_label": "Mercredi 30 décembre 2026",
+    "mention": "À la une",
+    "phrase_du_jour": "Ce mercredi : vendredi, le Spasfon et le Gaviscon ne seront plus remboursés qu’à 5 %, et c’est la mutuelle — ou le patient — qui paiera la différence ; à Paris, laisser un appartement vide coûtera désormais 30 % de taxe la première année, 60 % la deuxième ; France Travail pourra suspendre une allocation sur de simples soupçons de fraude, avant même d’avoir vérifié ; à Rambouillet, une trentaine de résidents de 72 à 90 ans doivent quitter leur résidence seniors avant le 23 janvier, un an après son ouverture ; et pour finir l’année, treize mobilisations qui ont gagné en 2026, racontées par Alternatives Économiques.",
+    "titre": "Médicaments : remboursés à 5 % dès vendredi",
+    "titres": [
+      "Spasfon, Gaviscon, Stilnox : vendredi, une centaine de médicaments ne seront plus remboursés qu’à 5 %",
+      "139 000 logements vides à Paris : laisser un appartement inoccupé coûtera désormais très cher",
+      "« Sanctionner d’abord, vérifier ensuite » : France Travail pourra couper une allocation sur de simples soupçons",
+      "« Ils pensaient avoir fait leur dernier déménagement » : à Rambouillet, la résidence seniors ferme un an après son ouverture",
+      "« La mobilisation, ça paie ! » : treize victoires de 2026 contre l’idée que rien ne sert à rien"
+    ],
+    "url_edition": "https://raw.githubusercontent.com/yann-amiry/la-lettre-du-matin/main/editions/2026-12-30.html",
+    "vignette": {
+      "alt": "Une pharmacienne remet une boîte de Spasfon à une cliente",
+      "credit": "Photo : Votre Assurance.",
+      "url": "https://www.votre-assurance.fr/wp-content/uploads/2026/10/ald-vos-medicaments-a-15-ne-sont-plus-rembourses-a-100-20261003.jpg"
+    }
+  },
+  {
     "date": "2026-12-29",
     "date_label": "Mardi 29 décembre 2026",
     "mention": "À la une",
