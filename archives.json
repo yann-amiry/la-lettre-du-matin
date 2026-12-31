@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-31",
+    "date_label": "Jeudi 31 décembre 2026",
+    "mention": "À la une",
+    "phrase_du_jour": "Ce jeudi : les pensions de base augmentent de 1,8 % demain, mais l’abattement fiscal des retraités tombe à 1 000 euros par foyer ; la « taxe lapin » sur les rendez-vous médicaux manqués est censurée pour la deuxième fois ; en Polynésie et au Sahara, les victimes des essais nucléaires n’auront plus à prouver leur exposition aux rayonnements ; et autour de David Lisnard, Mediapart cartographie les soutiens venus de l’extrême droite.",
+    "titre": "Retraites : +1,8 %, et un abattement qui fond",
+    "titres": [
+      "Pensions relevées de 1,8 %, abattement fiscal ramené à 1 000 euros : les deux faces du 1er janvier",
+      "Rendez-vous médical manqué : la « taxe lapin » censurée une deuxième fois, le reste du budget validé",
+      "Essais nucléaires : après soixante ans d’attente, ce n’est plus aux victimes de prouver leur exposition",
+      "« Le vrai danger fasciste, c’est La France insoumise » : la galaxie qui se forme autour de David Lisnard"
+    ],
+    "url_edition": "https://raw.githubusercontent.com/yann-amiry/la-lettre-du-matin/main/editions/2026-12-31.html",
+    "vignette": {
+      "alt": "Une pancarte de manifestante : « Ma retraite le sera aussi »",
+      "credit": "Photo : Tout-Metz.",
+      "url": "https://tout-metz.com/wp-content/uploads/2020/01/Manif-retraites-11012020-metz6-780x470.jpg"
+    }
+  },
+  {
     "date": "2026-12-30",
     "date_label": "Mercredi 30 décembre 2026",
     "mention": "À la une",
