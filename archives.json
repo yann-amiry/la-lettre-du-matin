@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027-01-01",
+    "date_label": "Vendredi 1er janvier 2027",
+    "mention": "À la une",
+    "phrase_du_jour": "Ce vendredi 1er janvier : pour ses derniers vœux, Emmanuel Macron reconnaît n’avoir « pas tout réussi » ; Marine Le Pen cherche toujours 10,7 millions d’euros auprès des banques françaises pour financer sa campagne ; le chèque énergie arrivera dès le 14 janvier et les cartes d’invalidité papier resteront valables jusqu’en 2032 ; et Didier Lallement, l’ancien préfet de police de Paris, siègera dans la commission chargée de dire ce qu’est une émeute.",
+    "titre": "Vœux : « pas tout réussi »",
+    "titres": [
+      "« Pas tout réussi » : pour ses derniers vœux, Emmanuel Macron défend dix ans à l’Élysée et renvoie le jugement à l’histoire",
+      "Dizaines de banques sollicitées, aucun prêt signé : la campagne de Marine Le Pen commence sur sa trésorerie",
+      "Chèque énergie dès le 14 janvier, cartes d’invalidité papier prolongées jusqu’en 2032 : les changements qui soulagent",
+      "Didier Lallement siègera dans la commission qui dira ce qu’est une émeute"
+    ],
+    "url_edition": "https://raw.githubusercontent.com/yann-amiry/la-lettre-du-matin/main/editions/2027-01-01.html",
+    "vignette": {
+      "alt": "Emmanuel Macron lors de ses derniers vœux, le 31 décembre 2026",
+      "credit": "Photo : FranceIntel.",
+      "url": "https://franceintel.fr/_next/image?url=https%3A%2F%2Farchives.franceintel.fr%2Fparker%2F2027%2F01%2F2027-01-01-emmanuel-macron-dresse-un-bilan-illusoir-25ca57-1798764089436.jpg&w=3840&q=90"
+    }
+  },
+  {
     "date": "2026-12-31",
     "date_label": "Jeudi 31 décembre 2026",
     "mention": "À la une",
