@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027-01-02",
+    "date_label": "Samedi 2 janvier 2027",
+    "mention": "À la une",
+    "phrase_du_jour": "Ce samedi 2 janvier : les retraites de base augmentent de 1,8 %, mais le gaz et le dentiste coûteront plus cher ; Mediapart dresse la carte des soutiens d’extrême droite qui gravitent autour de David Lisnard ; la tempête Éric a placé 63 départements en vigilance orange et arrêté des trains dans l’Ouest ; et un même pirate est soupçonné derrière les attaques contre les sites de l’Assemblée et de l’État.",
+    "titre": "Retraites +1,8 %, factures aussi",
+    "titres": [
+      "Retraites revalorisées de 1,8 %, gaz en hausse de 3,9 % : le 1er janvier, en euros, sur les comptes",
+      "Derrière le « bon sens » de David Lisnard, Mediapart cartographie une galaxie venue de l’extrême droite",
+      "63 départements en vigilance orange, des trains arrêtés dans l’Ouest : Éric a ouvert l’année en tempête",
+      "Assemblée, cadastre, permis de conduire : un même pirate soupçonné derrière la vague d’attaques contre l’État"
+    ],
+    "url_edition": "https://raw.githubusercontent.com/yann-amiry/la-lettre-du-matin/main/editions/2027-01-02.html",
+    "vignette": {
+      "alt": "Panneaux solaires sur un logement social",
+      "credit": "Photo : Construction21.",
+      "url": "https://www.construction21.org/france/data/sources/users/22067/20261214163446-solsolidaire.webp"
+    }
+  },
+  {
     "date": "2027-01-01",
     "date_label": "Vendredi 1er janvier 2027",
     "mention": "À la une",
